@@ -1,0 +1,30 @@
+{
+  "threshold": 6000,
+  "kind": "all",
+  "items": [
+    {
+      "name": "Airbus A350-900",
+      "place": "Europe",
+      "kind": "widebody",
+      "value": 15000,
+      "aux": 903,
+      "year": 2013
+    },
+    {
+      "name": "Airbus A380",
+      "place": "Europe",
+      "kind": "widebody",
+      "value": 14800,
+      "aux": 903,
+      "year": 2005
+    },
+    {
+      "name": "Boeing 747-8",
+      "place": "United States",
+      "kind": "widebody",
+      "value": 14310,
+      "aux": 903,
+      "year": 2010
+    }
+  ]
+}
